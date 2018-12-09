@@ -48,6 +48,7 @@ Maria Costin Bogdan
 
 ## Discutii
 * Detalii legate de implementare
+* Asignarea taskurilor
 
 ## Decizii
 * Am stabilit detaliile importante legate de implementare
