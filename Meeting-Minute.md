@@ -19,7 +19,7 @@ Maria Costin Bogdan
 * Stabilirea tehnologiilor folosite in proiect
 
 ## Discutii
-* Am inceput prin a stabili ce roluri va avea fiecare. Am hotarat ca Marius va fi PM, TODO Team Leader, Andrei Constantin Tester, iar restul Devs.
+* Am inceput prin a stabili ce roluri va avea fiecare. Am hotarat ca Marius va fi PM, Bogdan Team Leader, Andrei Constantin Tester, iar restul Devs.
 * Ne-am facut conturi pe Trello si am stabilit ca vom verifica acel board pentru gestionarea task-urilor.
 * Am decis ca vom implementa aplicatia in ASP.NET.
 
